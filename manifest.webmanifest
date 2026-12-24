@@ -1,0 +1,1 @@
+{"id":"./","name":"Universal TV Remote","short_name":"TV Remote","description":"Telecomando TV per dispositivi compatibili","lang":"it","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#080d18","theme_color":"#080d18","icons":[{"src":"./icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
